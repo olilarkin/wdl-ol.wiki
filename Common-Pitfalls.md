@@ -31,9 +31,9 @@ The WDL-OL IPlug Project should exist at the same level as WDL-OL/IPlugExamples/
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-`// Image resource locations for this plug.
-#define KNOB_FN "resources/img/knob.png"
-#define CAT_FN "resources/img/cat.png"`
+`// Image resource locations for this plug.`
+`#define KNOB_FN "resources/img/knob.png"`
+`#define CAT_FN "resources/img/cat.png"`
 
 **Xcode3**
 
