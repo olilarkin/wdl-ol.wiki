@@ -1,0 +1,1 @@
+TODO: some info about adding/modifying PNG resources on OSX/Windows
