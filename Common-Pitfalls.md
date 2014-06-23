@@ -8,7 +8,7 @@ This basically means that the resource has not been found. Perhaps it didn't get
 
 ***
 
-**Here are some instructions about how to add an image:**
+### Here are some instructions about how to add an image:
 
 Let's assume our WDL-OL IPlug Project is called _MyNewPlugin_ and the image we want to add is called _cat.png_.
 
@@ -25,15 +25,15 @@ The WDL-OL IPlug Project should exist at the same level as WDL-OL/IPlugExamples/
 
 * Now add a unique resource ID to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-``// Unique IDs for each image resource.
-``#define KNOB_ID 101
-``#define CAT_ID 102
+``// Unique IDs for each image resource.``
+``#define KNOB_ID 101``
+``#define CAT_ID 102``
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-``// Image resource locations for this plug.
-``#define KNOB_FN "resources/img/knob.png"
-``#define CAT_FN "resources/img/cat.png"
+``// Image resource locations for this plug.``
+``#define KNOB_FN "resources/img/knob.png"``
+``#define CAT_FN "resources/img/cat.png"``
 
 the following steps differ depending on which platform/IDE you are using
 
@@ -41,5 +41,6 @@ the following steps differ depending on which platform/IDE you are using
 
 * Open _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.xcodeproj and drag cat.png into the folder Resources/img/ inside the Xcode project. Xcode will give you a dialog asking which targets you want to add the resource to. Usually you would tick all of them except the one called "All" which is an Aggregate target for building all formats at once. You can now verify that your resource will be added to the plug-in/app bundle by checking the target's "Copy Bundle Resources" build-phase.
 
-
 **Visual Studio**
+
+
