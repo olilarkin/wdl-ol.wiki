@@ -12,7 +12,7 @@ This basically means that the resource has not been found. Perhaps it didn't get
 
 Let's assume our WDL-OL IPlug Project is called _MyNewPlugin_ and the image we want to add is called _cat.png_.
 
-The WDL-OL IPlug Project should exist at the same level as WDL-OL/IPlugExamples/IPlugEffect. Personally I put all my IPlug projects in a folder called WDL-OL/Projects (which is ignored in the WDL-OL .gitignore file), so if I were to make a new project I would first use [the duplicate script](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/duplicate.py) to clone the IPlugEffect example and then I would move that folder into WDL-OL/Projects/MyNewPlugin. If you don't yet know about how to do this, it is explained in the [Examples.rtf](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/Examples.rtf) file.
+The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples/IPlugEffect_. Personally I put all my IPlug projects in a folder called _WDL-OL/Projects_ (which is ignored in the WDL-OL .gitignore file), so if I were to make a new project I would first use [the duplicate script](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/duplicate.py) to clone the IPlugEffect example and then I would move that folder into _WDL-OL/Projects/MyNewPlugin_. If you don't yet know about how to do this, it is explained in the [Examples.rtf](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/Examples.rtf) file.
 
 
 
@@ -43,7 +43,7 @@ the following steps differ depending on which platform/IDE you are using
 
 **Xcode**
 
-* Open _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.xcodeproj and drag cat.png into the folder Resources/img/ inside the Xcode project. Xcode will give you a dialog asking which targets you want to add the resource to. Usually you would tick all of them except the one called "All" which is an Aggregate target for building all formats at once. You can now verify that your resource will be added to the plug-in/app bundle by checking the target's "Copy Bundle Resources" build-phase.
+* Open _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.xcodeproj_ and drag cat.png into the folder _Resources/img/_ inside the Xcode project. Xcode will give you a dialog asking which targets you want to add the resource to. Usually you would tick all of them except the one called "All" which is an Aggregate target for building all formats at once. You can now verify that your resource will be added to the plug-in/app bundle by checking the target's "Copy Bundle Resources" build-phase.
 
 **Visual Studio**
 
@@ -51,9 +51,9 @@ the following steps differ depending on which platform/IDE you are using
 
 * Now you have included the resource in your build, you can actually use it in the source code. In the plug-in's constructor, after creating the graphics context you can call:
 
-``IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);
+``IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);``
 
-in order to be able to use cat.png in an IControl that uses a bitmap, e.g. [IBitmapControl](https://github.com/olilarkin/wdl-ol/blob/master/WDL/IPlug/IControl.h#L153);
+in order to be able to use cat.png in an IControl that uses a bitmap, e.g. [IBitmapControl](https://github.com/olilarkin/wdl-ol/blob/master/WDL/IPlug/IControl.h#L153)
 
 ***
 
