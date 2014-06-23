@@ -12,7 +12,7 @@ This basically means that the resource has not been found. Perhaps it didn't get
 
 Let's assume our WDL-OL IPlug Project is called _MyNewPlugin_ and the image we want to add is called _cat.png_.
 
-The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples/IPlugEffect_. Personally I put all my IPlug projects in a folder called _WDL-OL/Projects_ (which is ignored in the WDL-OL .gitignore file), so if I were to make a new project I would first use [the duplicate script](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/duplicate.py) to clone the IPlugEffect example and then I would move that folder into _WDL-OL/Projects/MyNewPlugin_. If you don't yet know about how to do this, it is explained in the [Examples.rtf](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/Examples.rtf) file.
+The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples/IPlugEffect_. Personally I put all my IPlug projects in a folder called _WDL-OL/Projects_ (which is ignored in the WDL-OL .gitignore file), so if I were to make a new project I would first use [the duplicate script](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/duplicate.py) to clone the IPlugEffect example and then I would move that folder to _WDL-OL/Projects/MyNewPlugin_. If you don't yet know about how to do this, it is explained in the [Examples.rtf](https://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/Examples.rtf) file.
 
 
 
