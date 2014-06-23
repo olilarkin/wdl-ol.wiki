@@ -57,6 +57,6 @@ in order to be able to use cat.png in an IControl that uses a bitmap, e.g. [IBit
 
 ***
 
-### Things that could go wrong.
+### Things that could go wrong:
 
-* On OSX every bundle has a Info.plist file
+* On OSX every bundle has a Info.plist file and when image resources are loaded the IGraphics/Lice image loading routines need to have the correct bundle identifier in order to find the file. The elements that make up the bundle identifier are in _resource.h_ and are concatenated together in [IPlug_include_in_plug_hdr.h](https://github.com/olilarkin/wdl-ol/blob/master/WDL/IPlug/IPlug_include_in_plug_hdr.h#L50). Therefore if you decide to modify BUNDLE_MFR or BUNDLE_NAME in _resource.h_ it is of utmost importance that you also edit the .plist file for the targets to mirror those changes, otherwise the bundle ID will not match.
