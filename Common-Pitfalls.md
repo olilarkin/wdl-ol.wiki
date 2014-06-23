@@ -1,4 +1,4 @@
-## Adding/modifying resources to WDL-OL IPlug Projects
+## Adding/modifying image resources to WDL-OL IPlug Projects
 
 One of the most common things people post about on the WDL Forum is how to add an image resource. Perhaps they tried and got an assertion when they try and run the plug-in or app. Something like:
 
