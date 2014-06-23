@@ -26,13 +26,17 @@ The WDL-OL IPlug Project should exist at the same level as WDL-OL/IPlugExamples/
 * Now add a unique resource ID to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
 `// Unique IDs for each image resource.`
+
 `#define KNOB_ID 101`
+
 `#define CAT_ID 102`
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
 `// Image resource locations for this plug.`
+
 `#define KNOB_FN "resources/img/knob.png"`
+
 `#define CAT_FN "resources/img/cat.png"`
 
 **Xcode3**
