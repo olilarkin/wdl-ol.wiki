@@ -10,12 +10,14 @@ This basically means that the resource has not been found. Perhaps it didn't get
 
 Let's assume our WDL-OL IPlug Project is called _MyNewPlugin_ and the image we want to add is called _cat.png_.
 
+The WDL-OL IPlug Project should exist at the same level as WDL-OL\IPlugExamples\IPlugEffect. Personally I put all my IPlug projects in a folder called WDL-OL\Projects (which is ignored in the WDL-OL .gitignore file), so if I were to make a new project I would first use [the duplicate script](tps://github.com/olilarkin/wdl-ol/blob/master/IPlugExamples/duplicate.py)
+
 * Firstly, make sure your image is in PNG format. 
   By default WDL-OL IPlug only works with PNG files.
 
 * Copy the PNG file to the IPlug Project's image resource folder e.g.
 
-  IPlugEffect/Resources/img/image.png
+  MyNewPlugin/Resources/img/image.png
 
 * Now edit 
 
