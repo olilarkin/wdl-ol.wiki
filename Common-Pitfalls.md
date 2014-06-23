@@ -4,7 +4,9 @@ One of the most common things people post about on the WDL Forum is how to add a
 
 `Assertion failed: (imgResourceFound), function LoadIBitmap...`
 
-Here are some instructions about how to add an image:
+This basically means that the resource has not been found. Perhaps it didn't get included in the bundle (OSX) or baked into the binary (WIN) or perhaps it is there but not identified correctly.
+
+**Here are some instructions about how to add an image:**
 
 * Firstly, make sure your image is in PNG format. 
   By default WDL-OL IPlug only works with PNG files.
