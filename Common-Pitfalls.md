@@ -45,11 +45,12 @@ the following steps differ depending on which platform/IDE you are using
 
 * **Visual Studio:** Edit _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.rc_ with a text editor and add a line for your PNG resource like this...
 
-``#include "resource.h"``
+<pre><code>
+#include "resource.h"
 
-``KNOB_ID PNG KNOB_FN``
-
-``CAT_ID PNG CAT_FN``
+KNOB_ID PNG KNOB_FN
+CAT_ID PNG CAT_FN
+</code></pre>
 
 * Now you have included the resource in your build, you can actually use it in the source code. In the plug-in's constructor, after creating the graphics context you can call:
 
