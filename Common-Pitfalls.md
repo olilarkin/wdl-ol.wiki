@@ -49,8 +49,7 @@ CAT_ID PNG CAT_FN
 
 * Now you have included the resource in your build, you can actually use it in the source code. In the plug-in's constructor, after creating the graphics context you can call:
 
-<pre><code>IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);CAT_ID PNG CAT_FN
-</code></pre>
+<pre><code>IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);</code></pre>
 
 in order to be able to use cat.png in an IControl that uses a bitmap, e.g. [IBitmapControl](https://github.com/olilarkin/wdl-ol/blob/master/WDL/IPlug/IControl.h#L153)
 
