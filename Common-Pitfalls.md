@@ -25,15 +25,19 @@ The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples
 
 * Now add a unique resource ID to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-```// Unique IDs for each image resource.
+```
+// Unique IDs for each image resource.
 #define KNOB_ID 101
-#define CAT_ID 102</pre></code>
+#define CAT_ID 102
+```
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-``` // Image resource locations for this plug.
+``` 
+// Image resource locations for this plug.
 #define KNOB_FN "resources/img/knob.png"
-#define CAT_FN "resources/img/cat.png" </pre></code>
+#define CAT_FN "resources/img/cat.png" 
+```
 
 the following steps differ depending on which platform/IDE you are using
 
@@ -41,7 +45,8 @@ the following steps differ depending on which platform/IDE you are using
 
 * **Visual Studio:** Edit _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.rc_ with a text editor and add a line for your PNG resource like this...
 
-```#include "resource.h"
+```
+#include "resource.h"
 
 KNOB_ID PNG KNOB_FN
 CAT_ID PNG CAT_FN
@@ -49,7 +54,9 @@ CAT_ID PNG CAT_FN
 
 * Now you have included the resource in your build, you can actually use it in the source code. In the plug-in's constructor, after creating the graphics context you can call:
 
-```IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);```
+```
+IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);
+```
 
 in order to be able to use cat.png in an IControl that uses a bitmap, e.g. [IBitmapControl](https://github.com/olilarkin/wdl-ol/blob/master/WDL/IPlug/IControl.h#L153)
 
