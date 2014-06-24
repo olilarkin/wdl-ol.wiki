@@ -2,7 +2,9 @@
 
 One of the most common things people post about on the WDL Forum is how to add an image resource. Perhaps they tried and got an assertion when they try and run the plug-in or app. Something like:
 
-`Assertion failed: (imgResourceFound), function LoadIBitmap...`
+```C++
+Assertion failed: (imgResourceFound), function LoadIBitmap...
+```
 
 This basically means that the resource has not been found. Perhaps it didn't get included in the bundle (OSX) or baked into the binary (WIN) or perhaps it is there but was not referenced correctly in the source code.
 
@@ -33,7 +35,7 @@ The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-``` 
+```C++ 
 // Image resource locations for this plug.
 #define KNOB_FN "resources/img/knob.png"
 #define CAT_FN "resources/img/cat.png" 
@@ -45,7 +47,7 @@ the following steps differ depending on which platform/IDE you are using
 
 * **Visual Studio:** Edit _WDL-OL/Projects/MyNewPlugin/MyNewPlugin.rc_ with a text editor and add a line for your PNG resource like this...
 
-```
+```C++
 #include "resource.h"
 
 KNOB_ID PNG KNOB_FN
@@ -54,7 +56,7 @@ CAT_ID PNG CAT_FN
 
 * Now you have included the resource in your build, you can actually use it in the source code. In the plug-in's constructor, after creating the graphics context you can call:
 
-```
+```C++
 IBitmap cat = pGraphics->LoadIBitmap(CAT_ID, CAT_FN, 1 /*num frames*/);
 ```
 
