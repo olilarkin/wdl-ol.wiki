@@ -31,9 +31,9 @@ The WDL-OL IPlug Project should exist at the same level as _WDL-OL/IPlugExamples
 
 * Now add a reference to the file location to _WDL-OL/Projects/MyNewPlugin/resource.h_
 
-<pre><code>// Image resource locations for this plug.
+<pre><code> // Image resource locations for this plug.
 #define KNOB_FN "resources/img/knob.png"
-#define CAT_FN "resources/img/cat.png</pre></code>
+#define CAT_FN "resources/img/cat.png" </pre></code>
 
 the following steps differ depending on which platform/IDE you are using
 
